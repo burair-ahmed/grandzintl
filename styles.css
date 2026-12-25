@@ -2,28 +2,30 @@
    Design Tokens & Base Reset (Modernized Edition)
    ========================================================================== */
 :root {
-  --color-primary: #009ee2;
-  --color-primary-dark: #0077b3;
-  --color-primary-soft: rgba(0, 158, 226, 0.1);
-  --color-navy: #142340;
-  --color-topbar: #141923;
-  --color-gold: #c9ae6b;
-  --color-gold-dark: #b3944c;
-  --color-gold-light: #e5cf94;
-  --color-coral: #d94f4b;
-  --color-text: #1f2937;
-  --color-text-muted: #64748b;
-  --color-surface: #ffffff;
-  --color-surface-alt: #f8fafc;
-  --color-card-footer: #f8f7fb;
-  --color-border: #e2e8f0;
-  --color-footer-bg: #1c2938;
+  --color-primary: #0057AB;
+  --color-primary-dark: #003f7d;
+  --color-primary-soft: rgba(0, 87, 171, 0.1);
+  --color-accent: #E8133C;
+  --color-accent-dark: #c10f32;
+  --color-navy: #003b75;
+  --color-topbar: #000000;
+  --color-gold: #E8133C;
+  --color-gold-dark: #c10f32;
+  --color-gold-light: #ff4769;
+  --color-coral: #E8133C;
+  --color-text: #000000;
+  --color-text-muted: #4b5563;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #f5f7fa;
+  --color-card-footer: #f5f7fb;
+  --color-border: #dce3ec;
+  --color-footer-bg: #0a1b30;
 
-  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
-  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 14px 32px rgba(15, 23, 42, 0.11);
-  --shadow-lg: 0 22px 48px rgba(15, 23, 42, 0.16);
-  --shadow-glow: 0 8px 24px rgba(0, 158, 226, 0.25);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 14px 32px rgba(0, 35, 75, 0.12);
+  --shadow-lg: 0 22px 48px rgba(0, 35, 75, 0.16);
+  --shadow-glow: 0 8px 24px rgba(0, 87, 171, 0.28);
 
   --radius-sm: 6px;
   --radius-md: 10px;
@@ -31,8 +33,8 @@
   --radius-pill: 999px;
 
   --container-max: 1240px;
-  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -298,22 +300,19 @@ ul {
 
 .brand-logo {
   display: inline-flex;
-  flex-direction: column;
   align-items: center;
   line-height: 1;
-  gap: 2px;
   transition: transform 0.2s var(--ease-out);
+}
+
+.brand-logo__img {
+  height: 46px;
+  width: auto;
+  display: block;
 }
 
 .brand-logo:hover {
   transform: translateY(-1px);
-}
-
-.brand-logo__text {
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.18em;
-  color: #334155;
 }
 
 .main-nav__list {
@@ -566,7 +565,7 @@ ul {
   width: 72px;
   height: 3.5px;
   border-radius: var(--radius-pill);
-  background: linear-gradient(90deg, var(--color-primary), #38bdf8);
+  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
   margin: 0.95rem auto 0;
 }
 
@@ -599,22 +598,22 @@ ul {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.02em;
-  color: var(--color-primary-dark);
+  color: var(--color-primary);
   background: #ffffff;
-  border: 1px solid #bae6fd;
+  border: 1px solid rgba(0, 87, 171, 0.35);
   border-radius: var(--radius-pill);
   box-shadow: var(--shadow-xs);
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.18s var(--ease-out);
 }
 
 .filter-btn:hover {
-  background: #f0f9ff;
+  background: var(--color-primary-soft);
   border-color: var(--color-primary);
   transform: translateY(-1px);
 }
 
 .filter-btn.is-active {
-  background: linear-gradient(135deg, var(--color-primary), #0284c7);
+  background: var(--color-primary);
   border-color: transparent;
   color: #ffffff;
   box-shadow: var(--shadow-glow);
@@ -718,12 +717,12 @@ ul {
 .about-section__bg {
   position: relative;
   background:
-    radial-gradient(circle at 82% 24%, rgba(0, 158, 226, 0.2), transparent 44%),
-    radial-gradient(circle at 12% 80%, rgba(201, 174, 107, 0.14), transparent 42%),
-    linear-gradient(130deg, rgba(15, 27, 56, 0.97) 0%, rgba(26, 44, 78, 0.93) 58%, rgba(15, 23, 46, 0.97) 100%),
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 48px),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 36px);
-  color: #f3f4f6;
+    radial-gradient(circle at 82% 24%, rgba(232, 19, 60, 0.18), transparent 42%),
+    radial-gradient(circle at 12% 80%, rgba(255, 255, 255, 0.08), transparent 40%),
+    linear-gradient(130deg, #003e7c 0%, #0057AB 55%, #003468 100%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 36px);
+  color: #ffffff;
   padding: 5rem 0 8rem;
 }
 
@@ -769,12 +768,12 @@ ul {
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.02em;
-  color: #1c2230;
-  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold));
+  color: #ffffff;
+  background: var(--color-accent);
   border: 0;
   border-radius: var(--radius-pill);
-  box-shadow: 0 10px 24px rgba(201, 174, 107, 0.32);
-  transition: transform 0.2s var(--ease-out), box-shadow 0.2s ease, filter 0.2s ease;
+  box-shadow: 0 10px 24px rgba(232, 19, 60, 0.35);
+  transition: transform 0.2s var(--ease-out), box-shadow 0.2s ease, background 0.2s ease;
 }
 
 .btn-gold span {
@@ -783,8 +782,8 @@ ul {
 
 .btn-gold:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 30px rgba(201, 174, 107, 0.42);
-  filter: brightness(1.03);
+  background: var(--color-accent-dark);
+  box-shadow: 0 14px 30px rgba(232, 19, 60, 0.45);
 }
 
 .btn-gold:hover span {
@@ -829,8 +828,8 @@ ul {
   height: 58px;
   margin: 0 auto 1rem;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--color-gold-light), var(--color-gold));
-  box-shadow: 0 8px 20px rgba(201, 174, 107, 0.35), 0 0 0 6px rgba(201, 174, 107, 0.12);
+  background: linear-gradient(135deg, var(--color-primary), #0070d6);
+  box-shadow: 0 8px 20px rgba(0, 87, 171, 0.32), 0 0 0 6px rgba(0, 87, 171, 0.1);
   display: grid;
   place-items: center;
 }
@@ -838,7 +837,7 @@ ul {
 .stat-item__number {
   font-size: 2.15rem;
   font-weight: 800;
-  color: var(--color-gold-dark);
+  color: var(--color-primary);
   line-height: 1.15;
   font-variant-numeric: tabular-nums;
 }
@@ -1043,8 +1042,8 @@ ul {
    ========================================================================== */
 .site-footer__main {
   background:
-    radial-gradient(circle at 85% 15%, rgba(0, 158, 226, 0.16), transparent 45%),
-    linear-gradient(135deg, #162332 0%, #243548 100%);
+    radial-gradient(circle at 85% 15%, rgba(232, 19, 60, 0.14), transparent 44%),
+    linear-gradient(135deg, #001f3f 0%, #003a75 100%);
   color: #e2e8f0;
   padding: 4rem 0;
 }
@@ -1176,12 +1175,12 @@ ul {
 }
 
 .site-footer__bottom {
-  background: #101822;
-  color: #94a3b8;
+  background: #000000;
+  color: #d1d5db;
   text-align: center;
   padding: 1.05rem 0;
   font-size: 12.5px;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .site-footer__bottom p {
@@ -1200,16 +1199,17 @@ ul {
   height: 56px;
   border-radius: 50%;
   border: 0;
-  background: linear-gradient(135deg, #facc15, #eab308);
-  box-shadow: 0 10px 26px rgba(234, 179, 8, 0.42);
+  background: var(--color-accent);
+  box-shadow: 0 10px 26px rgba(232, 19, 60, 0.42);
   display: grid;
   place-items: center;
-  transition: transform 0.22s var(--ease-out), box-shadow 0.22s ease;
+  transition: transform 0.22s var(--ease-out), box-shadow 0.22s ease, background 0.2s ease;
 }
 
 .fab-chat:hover {
+  background: var(--color-accent-dark);
   transform: translateY(-3px) scale(1.06);
-  box-shadow: 0 14px 32px rgba(234, 179, 8, 0.5);
+  box-shadow: 0 14px 32px rgba(232, 19, 60, 0.5);
 }
 
 .fab-top {
@@ -1221,7 +1221,7 @@ ul {
   height: 38px;
   border-radius: 50%;
   border: 0;
-  background: linear-gradient(135deg, var(--color-primary), #0284c7);
+  background: var(--color-primary);
   color: #ffffff;
   box-shadow: var(--shadow-glow);
   display: grid;
