@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grandz International — Plastic Resins &amp; Chemical Raw Materials Supplier</title>
+  <meta name="description" content="Global supplier of plastic resins, titanium dioxide TiO2, construction chemicals, water treatment chemicals, detergent chemicals, and basic industrial chemicals." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <div class="top-bar__contacts">
+        <a href="mailto:sales@grandzinternational.com" class="top-bar__item">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          <span>Email: sales@grandzinternational.com</span>
+        </a>
+        <a href="https://wa.me/8618624832876" target="_blank" rel="noopener noreferrer" class="top-bar__item">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Whatsapp: +8618624832876</span>
+        </a>
+      </div>
+
+      <div class="top-bar__actions">
+        <button type="button" class="top-bar__search-btn" id="open-search-btn" aria-label="Search products">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+        </button>
+
+        <div class="lang-switcher">
+          <button type="button" class="lang-switcher__btn" id="lang-toggle" aria-haspopup="listbox" aria-expanded="false">
+            <span class="lang-flag" aria-hidden="true">🇺🇸</span>
+            <span id="lang-current">EN</span>
+            <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="m6 9 6 6 6-6"></path>
+            </svg>
+          </button>
+          <ul class="lang-switcher__menu" role="listbox" aria-label="Select language" hidden>
+            <li role="option" tabindex="0" data-lang="EN" data-flag="🇺🇸" aria-selected="true">🇺🇸 EN</li>
+            <li role="option" tabindex="0" data-lang="ES" data-flag="🇪🇸" aria-selected="false">🇪🇸 ES</li>
+            <li role="option" tabindex="0" data-lang="FR" data-flag="🇫🇷" aria-selected="false">🇫🇷 FR</li>
+            <li role="option" tabindex="0" data-lang="AR" data-flag="🇸🇦" aria-selected="false">🇸🇦 AR</li>
+            <li role="option" tabindex="0" data-lang="ZH" data-flag="🇨🇳" aria-selected="false">🇨🇳 ZH</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand-logo" aria-label="Grandz International Home">
+        <svg viewBox="0 0 64 56" width="44" height="38" aria-hidden="true">
+          <polygon points="32,2 60,16 60,40 32,54 4,40 4,16" fill="#0093dd" />
+          <polygon points="32,8 54,19 54,37 32,48 10,37 10,19" fill="#ffffff" />
+          <text x="32" y="34" font-family="Plus Jakarta Sans, sans-serif" font-size="16" font-weight="800" fill="#0093dd" text-anchor="middle" letter-spacing="-0.5">GI</text>
+        </svg>
+        <span class="brand-logo__text">GRANDZ INTL</span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <ul class="main-nav__list">
+          <li><a href="#top" class="main-nav__link is-active">HOME</a></li>
+
+          <li class="has-dropdown">
+            <button type="button" class="main-nav__link main-nav__trigger" aria-expanded="false">
+              POLYMERS
+              <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#products" data-filter-link="plastic-polymers">HDPE</a></li>
+              <li><a href="#products" data-filter-link="plastic-polymers">LLDPE</a></li>
+              <li><a href="#products" data-filter-link="plastic-polymers">LDPE</a></li>
+              <li><a href="#products" data-filter-link="plastic-polymers">Polypropylene PP</a></li>
+              <li><a href="#products" data-filter-link="plastic-polymers">PET Chips</a></li>
+              <li><a href="#products" data-filter-link="plastic-polymers">PVC Resin</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <button type="button" class="main-nav__link main-nav__trigger" aria-expanded="false">
+              CHEMICALS
+              <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#products" data-filter-link="titanium-dioxide">Titanium Dioxide TiO2</a></li>
+              <li><a href="#products" data-filter-link="construction">Construction Chemicals</a></li>
+              <li><a href="#products" data-filter-link="detergent">Detergent Chemicals</a></li>
+              <li><a href="#products" data-filter-link="water-treatment">Water Treatment</a></li>
+              <li><a href="#products" data-filter-link="basic">Basic Chemicals</a></li>
+            </ul>
+          </li>
+
+          <li class="has-dropdown">
+            <button type="button" class="main-nav__link main-nav__trigger" aria-expanded="false">
+              BRANDS
+              <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="m6 9 6 6 6-6"></path>
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#partners">SABIC</a></li>
+              <li><a href="#partners">ExxonMobil</a></li>
+              <li><a href="#partners">Dow</a></li>
+              <li><a href="#partners">Borouge</a></li>
+              <li><a href="#partners">Lotte Chemical</a></li>
+              <li><a href="#partners">SK Global</a></li>
+            </ul>
+          </li>
+
+          <li><a href="#about" class="main-nav__link">ABOUT</a></li>
+          <li><a href="#contact" class="main-nav__link">CONTACT</a></li>
+          <li><a href="#hot-sale" class="main-nav__link">CASES</a></li>
+          <li><a href="#hot-sale" class="main-nav__link">NEWS</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section Slider -->
+    <section id="top" class="hero-carousel" aria-roledescription="carousel" aria-label="Featured banners">
+      <div class="hero-carousel__controls">
+        <button type="button" class="hero-carousel__btn hero-carousel__btn--prev" data-direction="previous" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+        </button>
+        <button type="button" class="hero-carousel__btn hero-carousel__btn--next" data-direction="next" aria-label="Next slide">
+          <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="hero-carousel__track" id="hero-track" tabindex="0" role="group" aria-label="Banner slides">
+        <div class="hero-carousel__slide" role="group" aria-roledescription="slide" aria-label="1 of 2" data-marker-name="Go to slide 1: Chemical Raw Materials">
+          <img
+            src="chemical-raw-materials-banner.jpg"
+            alt="Chemical raw materials laboratory banner covering water treatment, construction, titanium dioxide, industrial chemicals, and more applications"
+            width="1920"
+            height="900"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-carousel__slide" role="group" aria-roledescription="slide" aria-label="2 of 2" data-marker-name="Go to slide 2: Plastic Raw Materials Supplier">
+          <img
+            src="polymer-resins-suppliers-Chemate.jpg"
+            alt="Your Reliable Plastic Raw Materials Supplier — PET, PP, PE, PVC, EVA, ABS polymer resins with global logistics"
+            width="1920"
+            height="900"
+          />
+        </div>
+      </div>
+
+      <p class="visually-hidden" id="hero-status" role="status" aria-live="polite"></p>
+
+      <nav class="hero-carousel__markers" id="hero-markers" aria-label="Choose a banner slide"></nav>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Plastic Resins &amp; Chemical Raw Materials Supplier</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">ALL</button>
+          <button type="button" class="filter-btn" data-filter="plastic-polymers" aria-pressed="false">PLASTIC POLYMERS</button>
+          <button type="button" class="filter-btn" data-filter="titanium-dioxide" aria-pressed="false">TITANIUM DIOXIDE TiO2</button>
+          <button type="button" class="filter-btn" data-filter="construction" aria-pressed="false">CONSTRUCTION CHEMICALS</button>
+          <button type="button" class="filter-btn" data-filter="detergent" aria-pressed="false">DETERGENT CHEMICALS</button>
+          <button type="button" class="filter-btn" data-filter="water-treatment" aria-pressed="false">WATER TREATMENT</button>
+          <button type="button" class="filter-btn" data-filter="basic" aria-pressed="false">BASIC CHEMICALS</button>
+        </div>
+
+        <div class="products-grid" id="products-grid" aria-live="polite">
+          <!-- Populated dynamically from script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-section__bg">
+        <div class="container about-section__inner">
+          <h2 class="about-section__title">ABOUT GRANDZ INTERNATIONAL</h2>
+          <p class="about-section__text">
+            <strong>Grandz International</strong> has developed into a large-scale inorganic fine chemical enterprise integrating R&amp;D, production and sales, specializing in the distribution of many well-known brands of plastic resins and titanium dioxide. The main polymers in Grandz International include HDPE, LDPE, LLDPE, mLLDPE, PP, PET, PVC, EVA, POE, EAA, etc. The hot sale titanium dioxide include R996, BLR-895, BLR-886, R5566, etc. In addition to the two categories of hot-selling products, we can also provide other chemical raw materials for water treatment, construction, and detergent industries, as well as some basic chemicals.
+          </p>
+          <p class="about-section__text">
+            Grandz International has established trade cooperation relations with customers from many countries and regions all over the world. They are Thailand, Vietnam, India, Malaysia, Indonesia, Philippines, Iran, USA, Ecuador, Chile, Brazil, Korea, Pakistan, South Africa, etc.
+          </p>
+          <a href="#contact" class="btn-gold">Read More <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+
+      <!-- Overlapping Stats Bar -->
+      <div class="container stats-wrapper">
+        <div class="stats-card" id="stats-card">
+          <div class="stat-item">
+            <div class="stat-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="#ffffff">
+                <path d="M12 2.5l2.9 5.88 6.5.94-4.7 4.58 1.11 6.47L12 17.3l-5.81 3.07 1.11-6.47-4.7-4.58 6.5-.94L12 2.5z" />
+              </svg>
+            </div>
+            <div class="stat-item__number" data-target="2005" data-suffix="">2005</div>
+            <div class="stat-item__label">Company Founded</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="#ffffff">
+                <path d="M12 2.5l2.9 5.88 6.5.94-4.7 4.58 1.11 6.47L12 17.3l-5.81 3.07 1.11-6.47-4.7-4.58 6.5-.94L12 2.5z" />
+              </svg>
+            </div>
+            <div class="stat-item__number" data-target="1200" data-suffix="+">1200+</div>
+            <div class="stat-item__label">Our Clients</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="#ffffff">
+                <path d="M12 2.5l2.9 5.88 6.5.94-4.7 4.58 1.11 6.47L12 17.3l-5.81 3.07 1.11-6.47-4.7-4.58 6.5-.94L12 2.5z" />
+              </svg>
+            </div>
+            <div class="stat-item__number" data-target="80" data-suffix="+">80+</div>
+            <div class="stat-item__label">Export Countries</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-item__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="#ffffff">
+                <path d="M12 2.5l2.9 5.88 6.5.94-4.7 4.58 1.11 6.47L12 17.3l-5.81 3.07 1.11-6.47-4.7-4.58 6.5-.94L12 2.5z" />
+              </svg>
+            </div>
+            <div class="stat-item__number" data-target="99" data-suffix="%">99%</div>
+            <div class="stat-item__label">Case Wins</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section id="partners" class="partners-section section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>OUR PARTNERS</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+        </div>
+
+        <div class="partners-grid" id="partners-grid">
+          <!-- Populated cleanly via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Hot Sale Products Section -->
+    <section id="hot-sale" class="hot-sale-section section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>HOT SALE PRODUCTS</h2>
+          <span class="section-heading__line" aria-hidden="true"></span>
+          <p class="section-heading__subtitle">PLEASE CHECK THE LATEST NEWS AND CASES IN GRANDZ INTERNATIONAL.</p>
+        </div>
+
+        <div class="hot-sale__arrow-wrap">
+          <a href="#hot-sale-grid" class="hot-sale__down-btn" aria-label="Scroll to hot sale products">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m7 7 5 5 5-5"></path>
+              <path d="m7 13 5 5 5-5"></path>
+            </svg>
+          </a>
+        </div>
+
+        <div class="timeline-grid" id="hot-sale-grid">
+          <!-- Populated via script.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="site-footer">
+    <div class="site-footer__main">
+      <div class="container site-footer__grid">
+        <div class="footer-links">
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#products" data-filter-link="plastic-polymers">Plastic Resins</a></li>
+            <li><a href="#products" data-filter-link="construction">Construction Chemicals</a></li>
+            <li><a href="#products" data-filter-link="water-treatment">Water Treatment</a></li>
+            <li><a href="#products" data-filter-link="detergent">Detergent Chemicals</a></li>
+            <li><a href="#products" data-filter-link="titanium-dioxide">Paint &amp; Coatings</a></li>
+            <li><a href="#products" data-filter-link="basic">Basic Chemicals</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <ul class="footer-contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#00a0e9" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="m9 9 6 6M15 9l-6 6"/></svg>
+              <span>Whatsapp: +86 18624832876</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#00a0e9" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <span>+86 18624832876 (WeChat)</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#00a0e9" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <a href="mailto:sales@grandzinternational.com">Email: sales@grandzinternational.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="#00a0e9" stroke-width="2"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4Z"/></svg>
+              <span>ADD: NO.80 PUHUI ROAD, ZHENGZHOU CITY, HENAN PROVINCE, CHINA</span>
+            </li>
+          </ul>
+
+          <hr class="footer-contact__divider" />
+
+          <div class="footer-socials" aria-label="Social media links">
+            <a href="#contact" class="social-circle social-circle--fb" aria-label="Facebook">f</a>
+            <a href="#contact" class="social-circle social-circle--tw" aria-label="Twitter">t</a>
+            <a href="#contact" class="social-circle social-circle--pi" aria-label="Pinterest">P</a>
+            <a href="#contact" class="social-circle social-circle--in" aria-label="LinkedIn">in</a>
+          </div>
+        </div>
+
+        <div class="footer-qr">
+          <div class="qr-card">
+            <div class="qr-card__code" data-qr="wechat" aria-label="WeChat QR code"></div>
+            <span class="qr-card__label">Wechat</span>
+          </div>
+          <div class="qr-card">
+            <div class="qr-card__code" data-qr="whatsapp" aria-label="WhatsApp QR code"></div>
+            <span class="qr-card__label">Whatsapp</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="container">
+        <p>Powered By Grandz International &copy; 2026.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Action Buttons -->
+  <button type="button" class="fab-chat" id="open-inquiry-btn" aria-label="Open inquiry form">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="#ffffff">
+      <path d="M20 2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h4l4 4 4-4h4c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 11H6v-2h12v2zm0-3H6V8h12v2z" />
+    </svg>
+  </button>
+
+  <button type="button" class="fab-top" id="back-to-top" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6"></path>
+    </svg>
+  </button>
+
+  <!-- Search Dialog -->
+  <dialog class="modal" id="search-dialog" aria-labelledby="search-dialog-title">
+    <div class="modal__header">
+      <h3 id="search-dialog-title">Search Products</h3>
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close search">&times;</button>
+    </div>
+    <div class="modal__body">
+      <label class="visually-hidden" for="product-search-input">Search chemical or polymer name</label>
+      <input type="search" id="product-search-input" class="modal__input" placeholder="Search e.g. HDPE, Titanium Dioxide, TCCA, Citric Acid..." />
+      <ul class="search-results" id="search-results"></ul>
+    </div>
+  </dialog>
+
+  <!-- Product Detail Dialog -->
+  <dialog class="modal" id="product-dialog" aria-labelledby="product-dialog-title">
+    <div class="modal__header">
+      <h3 id="product-dialog-title">Product Details</h3>
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close product details">&times;</button>
+    </div>
+    <div class="modal__body product-dialog__body" id="product-dialog-body"></div>
+  </dialog>
+
+  <!-- Inquiry Dialog -->
+  <dialog class="modal" id="inquiry-dialog" aria-labelledby="inquiry-dialog-title">
+    <div class="modal__header">
+      <h3 id="inquiry-dialog-title">Send Inquiry / Request a Quote</h3>
+      <button type="button" class="modal__close" data-close-dialog aria-label="Close inquiry form">&times;</button>
+    </div>
+    <form class="modal__body inquiry-form" id="inquiry-form">
+      <div class="form-group">
+        <label for="inq-name">Full Name</label>
+        <input id="inq-name" name="name" type="text" required placeholder="Your name" />
+      </div>
+      <div class="form-group">
+        <label for="inq-email">Email Address</label>
+        <input id="inq-email" name="email" type="email" required placeholder="you@company.com" />
+      </div>
+      <div class="form-group">
+        <label for="inq-product">Product of Interest</label>
+        <input id="inq-product" name="product" type="text" placeholder="e.g. HDPE, Rutile TiO2 R996" />
+      </div>
+      <div class="form-group">
+        <label for="inq-message">Message / Quantity</label>
+        <textarea id="inq-message" name="message" rows="4" required placeholder="Share grade, quantity (MT), and destination port..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary-full">Submit Inquiry</button>
+      <p class="form-feedback" id="inquiry-feedback" role="status" aria-live="polite" hidden></p>
+    </form>
+  </dialog>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
