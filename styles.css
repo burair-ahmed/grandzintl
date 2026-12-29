@@ -2926,9 +2926,13 @@ ul {
 
 .hdpe-inquiry-grid {
   display: grid;
-  grid-template-columns: 0.95fr 1.1fr;
+  grid-template-columns: minmax(280px, 0.78fr) minmax(0, 1.45fr);
   gap: 3rem;
   align-items: start;
+}
+
+.hdpe-inquiry-info {
+  padding-top: 0.75rem;
 }
 
 .hdpe-inquiry-info h2 {
@@ -2939,11 +2943,26 @@ ul {
   line-height: 1.35;
 }
 
+.hdpe-inquiry-form {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+  padding: 2.5rem 2.75rem;
+}
+
 .hdpe-inquiry-form h3 {
-  margin: 0 0 1.25rem;
-  font-size: 1.25rem;
+  margin: 0 0 1.5rem;
+  font-size: 1.35rem;
   font-weight: 800;
   color: var(--color-primary);
+}
+
+.hdpe-inquiry-form .form-group {
+  margin-bottom: 1.15rem;
+}
+
+.hdpe-inquiry-form .contact-form-grid {
+  gap: 0 1.25rem;
 }
 
 @media (max-width: 900px) {
@@ -2962,5 +2981,9 @@ ul {
   .product-spec-list,
   .hdpe-brands-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hdpe-inquiry-form {
+    padding: 1.5rem 1.25rem;
   }
 }
