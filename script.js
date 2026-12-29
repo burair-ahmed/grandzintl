@@ -248,6 +248,7 @@ function createQRCodeSVG(seed) {
    ========================================================================== */
 function renderProducts() {
   const grid = document.getElementById("products-grid");
+  if (!grid) return;
   grid.innerHTML = PRODUCTS.map(
     (product, index) => `
       <article class="product-card" data-category="${product.category}" data-index="${index}" tabindex="0" role="button" aria-label="View details for ${product.name}">
@@ -262,6 +263,7 @@ function renderProducts() {
 
 function renderPartners() {
   const grid = document.getElementById("partners-grid");
+  if (!grid) return;
   grid.innerHTML = PARTNERS.map(
     (partner) => `<div class="partner-card" title="${partner.name}">${createPartnerSVG(partner)}</div>`
   ).join("");
@@ -269,6 +271,7 @@ function renderPartners() {
 
 function renderHotSales() {
   const grid = document.getElementById("hot-sale-grid");
+  if (!grid) return;
   grid.innerHTML = HOT_SALES.map(
     (item) => `
       <article class="hot-card" data-hot-title="${item.title}" data-hot-cat="${item.category}" tabindex="0" role="button" aria-label="Inquire about ${item.title}">
@@ -283,7 +286,7 @@ function renderHotSales() {
 
 function renderQRCodes() {
   document.querySelectorAll("[data-qr]").forEach((el) => {
-    el.innerHTML = createQRCodeSVG(el.dataset.qr || "grandzinternational");
+    el.innerHTML = createQRCodeSVG(el.dataset.qr || "grandztrading");
   });
 }
 
@@ -295,6 +298,7 @@ function initHeroCarousel() {
   const track = document.getElementById("hero-track");
   const markersNav = document.getElementById("hero-markers");
   const statusEl = document.getElementById("hero-status");
+  if (!carousel || !track || !markersNav || !statusEl) return;
   const slides = Array.from(track.children);
   const prevBtn = carousel.querySelector('[data-direction="previous"]');
   const nextBtn = carousel.querySelector('[data-direction="next"]');
@@ -439,7 +443,10 @@ function setActiveFilter(filter) {
 }
 
 function initFilters() {
-  document.querySelectorAll(".filter-btn").forEach((btn) => {
+  const buttons = document.querySelectorAll(".filter-btn");
+  if (buttons.length === 0) return;
+
+  buttons.forEach((btn) => {
     btn.addEventListener("click", () => setActiveFilter(btn.dataset.filter));
   });
 
@@ -448,6 +455,11 @@ function initFilters() {
       setActiveFilter(link.dataset.filterLink);
     });
   });
+
+  const urlFilter = new URLSearchParams(window.location.search).get("filter");
+  if (urlFilter && CATEGORY_LABELS[urlFilter]) {
+    setActiveFilter(urlFilter);
+  }
 }
 
 /* ==========================================================================
@@ -455,6 +467,7 @@ function initFilters() {
    ========================================================================== */
 function initCounters() {
   const statsCard = document.getElementById("stats-card");
+  if (!statsCard) return;
   const counters = Array.from(statsCard.querySelectorAll(".stat-item__number"));
   const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   let animated = false;
@@ -538,27 +551,44 @@ function initModals() {
     productDialog.showModal();
   }
 
-  document.getElementById("products-grid").addEventListener("click", (e) => {
-    const card = e.target.closest(".product-card");
-    if (!card) return;
-    openProductDetail(PRODUCTS[Number(card.dataset.index)]);
-  });
+  const productsGrid = document.getElementById("products-grid");
+  if (productsGrid) {
+    productsGrid.addEventListener("click", (e) => {
+      const card = e.target.closest(".product-card");
+      if (!card) return;
+      openProductDetail(PRODUCTS[Number(card.dataset.index)]);
+    });
 
-  document.getElementById("products-grid").addEventListener("keydown", (e) => {
-    if (e.key !== "Enter" && e.key !== " ") return;
-    const card = e.target.closest(".product-card");
-    if (!card) return;
-    e.preventDefault();
-    openProductDetail(PRODUCTS[Number(card.dataset.index)]);
-  });
+    productsGrid.addEventListener("keydown", (e) => {
+      if (e.key !== "Enter" && e.key !== " ") return;
+      const card = e.target.closest(".product-card");
+      if (!card) return;
+      e.preventDefault();
+      openProductDetail(PRODUCTS[Number(card.dataset.index)]);
+    });
+  }
 
-  document.getElementById("hot-sale-grid").addEventListener("click", (e) => {
-    const card = e.target.closest(".hot-card");
-    if (!card) return;
-    inquiryProduct.value = card.dataset.hotTitle || "";
-    inquiryFeedback.hidden = true;
-    inquiryDialog.showModal();
-  });
+  const hotSaleGrid = document.getElementById("hot-sale-grid");
+  if (hotSaleGrid) {
+    hotSaleGrid.addEventListener("click", (e) => {
+      const card = e.target.closest(".hot-card");
+      if (!card) return;
+      inquiryProduct.value = card.dataset.hotTitle || "";
+      inquiryFeedback.hidden = true;
+      inquiryDialog.showModal();
+    });
+  }
+
+  const aboutInquiryForm = document.getElementById("about-inquiry-form");
+  const aboutInquiryFeedback = document.getElementById("about-inquiry-feedback");
+  if (aboutInquiryForm && aboutInquiryFeedback) {
+    aboutInquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      aboutInquiryFeedback.textContent = "Thank you! Your message has been recorded. Our sales team will respond shortly.";
+      aboutInquiryFeedback.hidden = false;
+      aboutInquiryForm.reset();
+    });
+  }
 
   document.getElementById("open-inquiry-btn").addEventListener("click", () => {
     inquiryFeedback.hidden = true;
