@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "firecrawl": {
+      "source": "firecrawl/skills",
+      "sourceType": "github",
+      "skillPath": "skills/core/firecrawl/SKILL.md",
+      "computedHash": "00479f03965713c71c951670a7f3766c5f5815600af732dde0739903dbd9ec01"
+    }
+  }
+}
